@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brampton Fresh Mart | Weekly Flyer, Food, Personal &amp; Household Care</title>
+  <meta name="description" content="Bright, value-packed supermarket in Brampton, ON. Browse weekly flyer specials across Food, Personal Care, and Household Care, check opening hours, and get directions." />
+  <meta property="og:title" content="Brampton Fresh Mart — Weekly Supermarket Flyer &amp; Deals" />
+  <meta property="og:description" content="Explore weekly offers across Food, Personal Care, and Household Care. View our Brampton address, map, opening hours, and build your in-store list." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GroceryStore",
+    "name": "Brampton Fresh Mart",
+    "telephone": "+19055550194",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "245 Queen St E",
+      "addressLocality": "Brampton",
+      "addressRegion": "ON",
+      "postalCode": "L6W 2B8",
+      "addressCountry": "CA"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday"], "opens": "08:00", "closes": "21:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "22:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "20:00" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span id="top-open-status" class="utility-status">
+          <span class="status-dot"></span>Checking store hours...
+        </span>
+        <span data-store-address>245 Queen St E, Brampton, ON L6W 2B8</span>
+      </div>
+      <div class="utility-right">
+        <span>Call In-Store: <a href="tel:+19055550194" class="utility-phone" data-phone-href data-store-phone>(905) 555-0194</a></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-logo-link" aria-label="Brampton Fresh Mart Home">
+        <span class="brand-mark" aria-hidden="true">FM</span>
+        <span class="brand-text">
+          <span class="brand-name" data-store-name>Brampton Fresh Mart</span>
+          <span class="brand-tag">Food · Personal · Household</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#offers">Weekly Flyer</a></li>
+          <li><a href="#departments">Departments</a></li>
+          <li><a href="#location">Store Hours &amp; Map</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="open-list-btn" class="list-toggle-btn" aria-controls="flyer-list-drawer" aria-expanded="false">
+          <span>My Flyer List</span>
+          <span id="list-count-badge" class="list-count-badge">0</span>
+        </button>
+        <a href="tel:+19055550194" id="header-call-btn" class="btn btn-green btn-sm call-desktop-btn" data-phone-href>Call Store</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Flyer Banner -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-kicker">Your Neighborhood Value Supermarket · Brampton, ON</span>
+          <h1 class="hero-title">Fresh deals every aisle, <span>every week.</span></h1>
+          <p class="hero-sub">
+            Shop everyday low prices across Food, Personal Care, and Household Care.
+            Scan this week’s flyer specials below and build your list before you visit.
+          </p>
+
+          <div class="super-saver-strip" role="note" aria-label="Weekly promotional offer">
+            <span class="saver-burst">UP TO 40% OFF</span>
+            <span class="saver-text">
+              <strong>WEEKLY IN-STORE SPECIALS</strong>
+              Fresh produce, family rice bags, personal care &amp; home essentials on sale now.
+            </span>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#offers" id="hero-offers-btn" class="btn btn-red">View Weekly Offers</a>
+            <a href="#location" id="hero-directions-btn" class="btn btn-outline">Get Directions</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>3 Full</strong>
+              <span>Core Departments</span>
+            </div>
+            <div class="stat-item">
+              <strong>Daily</strong>
+              <span>Fresh Produce Restock</span>
+            </div>
+            <div class="stat-item">
+              <strong>Free</strong>
+              <span>Storefront Parking</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img src="assets/food.jpg" alt="Fresh apples, mangoes, leafy greens, basmati rice and spices at Brampton Fresh Mart" width="1200" height="900" />
+          </div>
+          <div class="hero-photo-footer">
+            <span>245 Queen St E, Brampton · Open 7 Days</span>
+            <span class="hero-valid-chip">In-Store Flyer Active</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Departments Showcase -->
+    <section id="departments" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Shop Our Aisles</span>
+            <h2 class="section-title">Everything your home needs under one roof</h2>
+            <p class="section-lead">Explore our three main departments and jump straight to each aisle’s weekly flyer specials.</p>
+          </div>
+        </div>
+
+        <div id="departments-grid" class="departments-grid"></div>
+      </div>
+    </section>
+
+    <!-- Weekly Flyer Offers -->
+    <section id="offers" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Weekly Supermarket Flyer</span>
+            <h2 class="section-title">This week’s top in-store offers</h2>
+            <p class="section-lead">Filter by department or search an item, then add favorites to your personal in-store shopping list.</p>
+          </div>
+        </div>
+
+        <div class="flyer-toolbar">
+          <div class="category-tabs" role="tablist" aria-label="Filter flyer offers by department">
+            <button type="button" id="tab-all" class="tab-btn is-active" data-dept="all" role="tab" aria-selected="true">All Deals</button>
+            <button type="button" id="tab-food" class="tab-btn" data-dept="food" role="tab" aria-selected="false">Food</button>
+            <button type="button" id="tab-personal" class="tab-btn" data-dept="personal" role="tab" aria-selected="false">Personal Care</button>
+            <button type="button" id="tab-household" class="tab-btn" data-dept="household" role="tab" aria-selected="false">Household Care</button>
+          </div>
+
+          <div class="search-box">
+            <label for="deal-search-input" class="sr-only">Search weekly offers</label>
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+            </svg>
+            <input id="deal-search-input" type="search" placeholder="Search apples, rice, detergent..." autocomplete="off" />
+          </div>
+        </div>
+
+        <div id="deals-grid" class="deals-grid"></div>
+      </div>
+    </section>
+
+    <!-- Value Banner -->
+    <section class="promo-band" aria-label="Store highlights">
+      <div class="container promo-grid">
+        <div class="promo-item">
+          <h3>Fresh Every Morning</h3>
+          <p>Produce crates and bakery staples are checked and restocked every day before doors open.</p>
+        </div>
+        <div class="promo-item">
+          <h3>Family-Sized Value</h3>
+          <p>Big savings on bulk rice bags, spices, soaps, and laundry essentials every single week.</p>
+        </div>
+        <div class="promo-item">
+          <h3>Easy Brampton Access</h3>
+          <p>Right off Queen St E &amp; Hwy 410 with transit stops outside and free plaza parking.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location, Map & Opening Hours -->
+    <section id="location" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Plan Your Visit</span>
+            <h2 class="section-title">Location, map &amp; opening hours</h2>
+            <p class="section-lead">Stop by our Brampton store seven days a week or tap below to call ahead for stock questions.</p>
+          </div>
+        </div>
+
+        <div class="location-grid">
+          <div class="info-card">
+            <div class="map-svg-wrap" role="img" aria-label="Street map locator showing Brampton Fresh Mart at 245 Queen St E near Hwy 410">
+              <svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg">
+                <rect width="640" height="280" fill="#eef4ec" />
+                <!-- Park blocks -->
+                <rect x="28" y="24" width="130" height="90" rx="10" fill="#d7ead2" />
+                <rect x="468" y="168" width="144" height="86" rx="10" fill="#d7ead2" />
+                <!-- Neighborhood grid blocks -->
+                <rect x="196" y="26" width="190" height="88" rx="8" fill="#e2e8e0" />
+                <rect x="468" y="26" width="144" height="88" rx="8" fill="#e2e8e0" />
+                <rect x="28" y="168" width="130" height="86" rx="8" fill="#e2e8e0" />
+                <rect x="196" y="168" width="190" height="86" rx="8" fill="#e2e8e0" />
+                <!-- Hwy 410 vertical highway -->
+                <rect x="410" y="0" width="34" height="280" fill="#f7d277" />
+                <line x1="427" y1="0" x2="427" y2="280" stroke="#c99518" stroke-width="2" stroke-dasharray="10 8" />
+                <!-- Minor street -->
+                <rect x="170" y="0" width="14" height="280" fill="#ffffff" />
+                <!-- Queen St E main arterial -->
+                <rect x="0" y="126" width="640" height="28" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5" />
+                <line x1="0" y1="140" x2="640" y2="140" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="12 10" />
+                <!-- Road Labels -->
+                <text x="58" y="145" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#374151">QUEEN ST E</text>
+                <text x="502" y="145" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#374151">QUEEN ST E</text>
+                <g transform="translate(432, 62) rotate(-90)">
+                  <text x="0" y="0" font-family="Arial, sans-serif" font-size="12" font-weight="800" fill="#7c4a00">HWY 410</text>
+                </g>
+                <text x="38" y="75" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#16794b">Chinguacousy Area</text>
+                <text x="488" y="216" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#16794b">Free Plaza Lot</text>
+                <!-- Store Pin -->
+                <circle cx="315" cy="126" r="24" fill="rgba(217, 38, 38, 0.16)" />
+                <path d="M315 80 C298 80 286 92 286 108 C286 128 315 148 315 148 C315 148 344 128 344 108 C344 92 332 80 315 80 Z" fill="#d92626" stroke="#ffffff" stroke-width="3" />
+                <circle cx="315" cy="107" r="9" fill="#ffc93c" />
+                <!-- Pin Callout Label -->
+                <rect x="206" y="42" width="218" height="30" rx="15" fill="#18181b" />
+                <text x="315" y="61" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Brampton Fresh Mart · 245 Queen St E</text>
+              </svg>
+            </div>
+
+            <div class="address-block">
+              <div>
+                <small>Store Address</small>
+                <strong data-store-address>245 Queen St E, Brampton, ON L6W 2B8</strong>
+              </div>
+              <div>
+                <small>Phone Number</small>
+                <strong><a href="tel:+19055550194" data-phone-href data-store-phone>(905) 555-0194</a></strong>
+              </div>
+            </div>
+
+            <p class="location-note" data-store-intersection>Near Queen St E &amp; Hwy 410 · Free plaza parking</p>
+
+            <div class="location-actions">
+              <a href="https://www.google.com/maps/search/?api=1&query=245+Queen+St+E+Brampton+ON+L6W+2B8" id="open-maps-btn" class="btn btn-red btn-sm" target="_blank" rel="noopener noreferrer" data-maps-href>Open in Google Maps</a>
+              <a href="tel:+19055550194" id="location-call-btn" class="btn btn-green btn-sm" data-phone-href>Tap to Call</a>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div>
+              <span class="section-eyebrow">Store Hours</span>
+              <h3 class="section-title" style="font-size:1.55rem; margin-bottom:14px;">Open 7 Days a Week</h3>
+              <span id="hours-status-pill" class="hours-status-pill">Checking status...</span>
+            </div>
+
+            <table class="hours-table" aria-label="Store opening hours">
+              <tbody id="hours-tbody"></tbody>
+            </table>
+
+            <p style="font-size:0.82rem; color:var(--ink-muted);">
+              Holiday hours may vary slightly. Call <strong data-store-phone>(905) 555-0194</strong> before late-evening visits.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-Over Shopping List Drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="flyer-list-drawer" class="flyer-drawer" aria-label="My In-Store Flyer List" role="dialog" aria-modal="true">
+    <div class="drawer-header">
+      <h2>My Flyer List</h2>
+      <button type="button" id="close-list-btn" class="icon-btn" aria-label="Close shopping list">×</button>
+    </div>
+
+    <div id="flyer-list-items" class="drawer-body"></div>
+
+    <div class="drawer-footer">
+      <div class="totals-row">
+        <span>Estimated Flyer Total</span>
+        <span id="list-est-total">$0.00</span>
+      </div>
+      <div class="totals-row is-savings">
+        <span>Estimated Weekly Savings</span>
+        <span id="list-est-savings">$0.00</span>
+      </div>
+      <div class="drawer-actions">
+        <button type="button" id="copy-list-btn" class="btn btn-green btn-sm">Copy Shopping List</button>
+        <button type="button" id="clear-list-btn" class="btn btn-outline btn-sm">Clear</button>
+      </div>
+      <div id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></div>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 <strong data-store-name>Brampton Fresh Mart</strong> · <span data-store-address>245 Queen St E, Brampton, ON L6W 2B8</span></span>
+      <span>Phone: <a href="tel:+19055550194" data-phone-href data-store-phone>(905) 555-0194</a></span>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Action Bar -->
+  <nav class="mobile-sticky-bar" aria-label="Quick store actions">
+    <a href="tel:+19055550194" id="mobile-call-btn" class="btn btn-green" data-phone-href>Call Store</a>
+    <a href="https://www.google.com/maps/search/?api=1&query=245+Queen+St+E+Brampton+ON+L6W+2B8" id="mobile-maps-btn" class="btn btn-outline" target="_blank" rel="noopener noreferrer" data-maps-href>Directions</a>
+    <a href="#offers" id="mobile-deals-btn" class="btn btn-red">Weekly Deals</a>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
